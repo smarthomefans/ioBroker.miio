@@ -29,7 +29,7 @@
     "miio-lite": "^0.15.7"
   },
   "devDependencies": {
-    "@iobroker/testing": "^1.2.5",
+    "@iobroker/testing": "^6.3.4",
     "@types/chai": "^4.1.7",
     "@types/chai-as-promised": "^7.1.0",
     "@types/gulp": "^4.0.6",
