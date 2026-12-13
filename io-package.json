@@ -3,6 +3,10 @@
         "name": "miio",
         "version": "0.0.13",
         "news": {
+            "### __WORK IN PROGRESS__": {
+                "en": "Fix devices staying offline forever: retry configured devices which failed to connect and re-create devices after a connection loss",
+                "ru": "Исправлено вечное отключение устройств: переподключение устройств, не подключившихся при старте, и пересоздание устройств после потери связи"
+            },
             "0.0.13": {
                 "en": "Fix device can not control after adapter restart",
                 "de": "Fix Gerät kann nach Adapter-Neustart nicht kontrollieren",
