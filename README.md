@@ -50,6 +50,9 @@ This adapter controls devices which followed miIO protocol.
 
 
 ## Changelog
+### __WORK IN PROGRESS__
+* Fix devices staying offline forever: retry configured devices which failed to connect and re-create devices after a connection loss
+
 ### 0.0.13 (2019-09-19)
 * Fix device can not control after adapter restart
 
