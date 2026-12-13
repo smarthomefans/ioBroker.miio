@@ -66,6 +66,7 @@
     "test:unit": "mocha test/unit --exit",
     "test:integration": "mocha test/integration --exit",
     "test": "npm run test:ts && npm run test:package",
+    "test:reconnect": "node test/unit/reconnect.test.js",
     "lint": "eslint --ext .ts src"
   },
   "bugs": {
